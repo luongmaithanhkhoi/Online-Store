@@ -1,0 +1,176 @@
+﻿@using WebBanDoDienTu.Models;
+@using X.PagedList.Mvc.Core;
+@model X.PagedList.IPagedList<HoaDon>
+@{
+    ViewData["Title"] = "DanhMucHoaDon";
+    Layout = "~/Views/Shared/_LayoutShopcart.cshtml";
+}
+
+@functions
+{
+    public string getStringValue(float value)
+    {
+        string a = value.ToString();
+        int length = a.Length;
+        a = a.Insert(length - 3, ".");
+        if (length > 9)
+        {
+
+            a = a.Insert(length - 9, ".");
+        }
+        if (length > 6)
+        {
+
+            a = a.Insert(length - 6, ".");
+        }
+        return a.ToString();
+    }
+
+    public static string getStringName(string name)
+    {
+        name = name.Replace("-", " ");
+        name = name.ToLower();
+        string pattern = @"(\s\S)";
+        char[] charArr = name.ToCharArray();
+        charArr[0] = Char.ToUpper(charArr[0]);
+        foreach (System.Text.RegularExpressions.Match m in System.Text.RegularExpressions.Regex.Matches(name, pattern))
+        {
+            charArr[m.Index + 1] = m.Value.ToUpper().Trim()[0];
+        }
+
+        return new String(charArr);
+    }
+
+}
+<div class="d-flex justify-content-center"><h4>Danh Sách Đơn Hàng Của Bạn</h4></div>
+
+<div class="container-fluid page-body-wrapper">
+    <div class="main-panel">
+        <div class="content-wrapper">
+            <div class="row">
+                <div class="col-lg-12 stretch-card">
+                    <div class="card">
+                        <div class="card-body table-responsive">
+                            @* <h4 class="card-title">Table with contextual classes</h4> *@
+                            @* <p class="card-description">
+                            Add class <code>.table-{color}</code>
+                            </p> *@
+                            <table class="table table-bordered table-striped table-hover table-condensed">
+                                <thead>
+                                    <tr class="table-warning" style="width: 30%">
+                                        <th asp-for="Name">
+                                            @Html.DisplayNameFor(model => model[0].NgayTaoHoaDon)
+                                        </th>
+                                        <th asp-for="Name">
+                                            @Html.DisplayNameFor(model => model[0].TongTien)
+                                        </th>
+                                        <th asp-for="Name">
+                                            @Html.DisplayNameFor(model => model[0].GiamGia)
+                                        </th>
+                                        <th asp-for="Name">
+
+                                            @Html.DisplayNameFor(model => model[0].PhuongThucThanhToan)
+                                        </th>
+                                         <th asp-for="Name">
+                                        @* @Html.DisplayNameFor(model => model[0].MaSoThue) *@ Địa Chỉ
+                                        </th>
+                                        <th asp-for="Name">
+                                        @* @Html.DisplayNameFor(model => model[0].ThongTinThue) *@ Thông Tin Liên Hệ Người Nhận
+                                        </th>
+                                        <th asp-for="Name">
+                                            @Html.DisplayNameFor(model => model[0].GhiChu)
+                                        </th>
+                                        @* <th asp-for="Name">
+                                        @Html.DisplayNameFor(model => model[0].KhachHangs)
+                                        </th>
+                                        <th asp-for="Name">
+                                        @Html.DisplayNameFor(model => model[0].NhanViens)
+                                        </th> *@
+                                        <th>Chức Năng</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @{
+                                        int i = 0;
+                                        string @cls = "table-success";
+                                    }
+                                    @foreach (var item in Model)
+                                    {
+                                        i = i + 1;
+                                        cls = "table-success";
+                                        if (i % 2 == 0)
+                                        {
+                                            cls = "table-primary";
+                                        }
+                                        <tr class="@cls">
+                                            <td>
+                                                @Html.DisplayFor(modelItem => item.NgayTaoHoaDon)
+                                            </td>
+                                            <td>
+                                                @getStringValue(item.TongTien)
+                                              @*   @Html.DisplayFor(modelItem => item.TongTien) *@
+                                            </td>
+                                            @if (item.GiamGia == 0)
+                                            {
+                                                <td>Không áp dụng giảm giá</td>
+                                            }
+                                            else
+                                            {
+                                                <td>Có sử dụng giảm giá</td>
+                                            }
+                                            @* <td>
+
+                                        @Html.DisplayFor(modelItem => item.GiamGia)
+                                        </td> *@
+                                            @if (item.PhuongThucThanhToan == 0)
+                                            {
+                                                <td>Thanh toán khi nhận hàng</td>
+                                            }
+                                            else
+                                            {
+                                                <td>Thanh toán qua ngân hàng</td>
+                                            }
+                                            @* <td>
+
+                                        @Html.DisplayFor(modelItem => item.PhuongThucThanhToan)
+                                        </td> *@
+                                            <td>
+                                        @Html.DisplayFor(modelItem => item.MaSoThue)
+                                        </td>
+                                        <td>
+                                        @Html.DisplayFor(modelItem => item.ThongTinThue)
+                                        </td>
+                                            <td>
+                                                @Html.DisplayFor(modelItem => item.GhiChu)
+                                            </td>
+                                            @*  <td>
+                                        @Html.DisplayFor(modelItem => item.KhachHangs.MaKhachHang)
+                                        </td>
+                                        <td>
+                                        @Html.DisplayFor(modelItem => item.NhanViens.MaNhanVien)
+                                        </td> *@
+                                            <td>
+                                               @*  <a asp-action="Edit" asp-route-id="@item.MaHoaDon">Edit</a> | *@
+                                                <a asp-action="ChiTietHoaDon" asp-route-maHoaDon="@item.MaHoaDon">Details</a> 
+                                         @*        <a asp-action="Delete" asp-route-id="@item.MaHoaDon">Delete</a> *@
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="col-lg-12 d-flex justify-content-center">
+                            <div class="product__pagination">
+                                @Html.PagedListPager(Model, page => Url.Action("DanhSachHoaDon", new{page=page}), new
+                                X.PagedList.Web.Common.PagedListRenderOptions() {
+                                LiElementClasses = new List<String> {"page-item"},
+                                PageClasses = new List<String> {"page-link"}
+                                })
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

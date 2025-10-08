@@ -1,0 +1,85 @@
+﻿@functions
+{
+    public decimal getShip(decimal input)
+    {
+        decimal getShipp;
+        if (input < 500)
+        {
+            getShipp = input * (decimal)0.05;
+            return getShipp;
+        }
+        return 0;
+    }
+    public string getStringValue(float value)
+    {
+        string a = value.ToString();
+        int length = a.Length;
+        if (length < 3)
+        {
+            return a.ToString();
+        }
+        a = a.Insert(length - 3, ".");
+        if (length > 10)
+        {
+
+            a = a.Insert(length - 9, ".");
+        }
+        if (length > 6)
+        {
+
+            a = a.Insert(length - 6, ".");
+        }
+        return a.ToString();
+    }
+
+    public string getStringValue1(decimal value)
+    {
+       
+     
+        string a = value.ToString();
+        int length = a.Length;
+        
+        if (length < 3)
+        {
+            return a.ToString();
+        }
+        a = a.Insert(length - 3, ".");
+        if (length > 10)
+        {
+
+            a = a.Insert(length - 9, ".");
+        }
+        if (length > 7)
+        {
+
+            a = a.Insert(length - 6, ".");
+        }
+        return a.ToString();
+    }
+    public static string getStringName(string name)
+    {
+        name = name.Replace("-", " ");
+        name = name.ToLower();
+        string pattern = @"(\s\S)";
+        char[] charArr = name.ToCharArray();
+        charArr[0] = Char.ToUpper(charArr[0]);
+        foreach (System.Text.RegularExpressions.Match m in System.Text.RegularExpressions.Regex.Matches(name, pattern))
+        {
+            charArr[m.Index + 1] = m.Value.ToUpper().Trim()[0];
+        }
+
+        return new String(charArr);
+    }
+}
+@model Cart
+@if (Model?.ComputeTotalValues() == null)
+{
+    <span>0</span>
+}else
+{
+    <span> @getStringValue1(Model.ComputeTotalValues())</span>
+}
+
+@*  <span> @getStringValue1(Model.ComputeTotalValues())</span> *@
+
+@* <span> @Model.ComputeTotalValues()</span> *@

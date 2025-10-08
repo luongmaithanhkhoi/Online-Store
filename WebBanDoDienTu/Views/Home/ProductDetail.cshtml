@@ -1,0 +1,191 @@
+﻿
+@{
+    ViewData["Title"] = "ProductDetail";
+    // Layout = "~/Views/Shared/_LayoutHome.cshtml";
+    Layout = "~/Views/Shared/_LayoutShopcart.cshtml";
+}
+
+
+@functions
+{
+    public string getStringValue(float value)
+    {
+        string a = value.ToString();
+        int length = a.Length;
+        a = a.Insert(length - 3, ".");
+        if (length > 10)
+        {
+
+            a = a.Insert(length - 9, ".");
+        }
+        if (length > 6)
+        {
+
+            a = a.Insert(length - 6, ".");
+        }
+        return a.ToString();
+    }
+
+    public static string getStringName(string name)
+    {
+        name = name.Replace("-", " ");
+        name = name.ToLower();
+        string pattern = @"(\s\S)";
+        char[] charArr = name.ToCharArray();
+        charArr[0] = Char.ToUpper(charArr[0]);
+        foreach (System.Text.RegularExpressions.Match m in System.Text.RegularExpressions.Regex.Matches(name, pattern))
+        {
+            charArr[m.Index + 1] = m.Value.ToUpper().Trim()[0];
+        }
+
+        return new String(charArr);
+    }
+    public int changeString(string name)
+    {
+
+        string[] strArray = name.Split("//");
+        return strArray.Length;
+    }
+
+}
+
+@model WebBanDoDienTu.ViewModels.HomeProductDetailViewModel
+<section class="product-details spad">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 col-md-6">
+                <div class="product__details__pic">
+                    <div class="product__details__pic__item">
+                        <img class="product__details__pic__item--large"
+                             src="@Url.Content("../LayoutIndex/img/featured/" + Model.danhMucSanPham.AnhDaiDien)" alt="">
+                    </div>
+                    <div class="product__details__pic__slider owl-carousel">
+                        @foreach (var img in Model.anhSp)
+                        {
+                            <img data-imgbigurl="@Url.Content("../LayoutIndex/img/All-img/" + img.ViTriLuu)"
+                                 src="@Url.Content("../LayoutIndex/img/All-img/" + img.ViTriLuu)" alt="">
+                        }
+                       
+                    </div>
+                    
+                </div>
+            </div>
+
+            <div class="col-lg-6 col-md-6">
+                <div class="product__details__text">
+                    <h3>@getStringName(Model.danhMucSanPham.TenSP)</h3>
+                    <div class="product__details__rating">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-half-o"></i>
+                        <span>(18 reviews)</span>
+                    </div>
+                    <div class="product__details__price">@getStringValue(Model.danhMucSanPham.GiaLonNhat)</div>
+                    <p>
+                       
+                        <table class="table table-striped">
+                            <tbody>
+                                                  
+                                @{
+                                    string[] a = @Model.danhMucSanPham.MaDacTinh.Split("/");
+                                    foreach(var item in a)
+                                    {
+                                            <tr>
+                                                <td> @item</td>
+                                            </tr>
+                                    }
+                                }
+                            </tbody>
+                        </table>
+                        
+                      
+                        
+                    </p>
+                    <div class="product__details__quantity">
+              
+                        <div class="pro-qty1">
+                            <span class="dec qtybtn sty">-</span>
+                                <input class="styin input-number" type="text" value="1"/>
+                            <span class="inc qtybtn sty">+</span>
+  
+                        </div>
+                    </div>
+                   
+                    <a href="/ShopCart/AddToCart?maSP=@Model.danhMucSanPham.MaSP" style="background-color:red" class="primary-btn">ADD TO CARD</a>
+                    <a href="#" class="heart-icon"><span class="icon_heart_alt"></span></a>
+                    <ul>
+                        <li><b>Availability</b> <span>In Stock</span></li>
+                        <li><b>Shipping</b> <span>01 day shipping. <samp>Free pickup today</samp></span></li>
+                        <li><b>Weight</b> <span>@Model.danhMucSanPham.CanNang</span></li>
+                        <li>
+                            <b>Share on</b>
+                            <div class="share">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                                <a href="#"><i class="fa fa-pinterest"></i></a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-12">
+                <div class="product__details__tab">
+                    <ul class="nav nav-tabs" role="tablist">
+                        <li class="nav-item">
+                            <a class="nav-link active" data-toggle="tab" href="#tabs-1" role="tab"
+                               aria-selected="true">Information</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" data-toggle="tab" href="#tabs-2" role="tab"
+                               aria-selected="false"> Description</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" data-toggle="tab" href="#tabs-3" role="tab"
+                               aria-selected="false">Reviews <span></span></a>
+                        </li>
+                    </ul>
+                    <div class="tab-content">
+                        <div class="tab-pane active" id="tabs-1" role="tabpanel">
+                            <div class="product__details__tab__desc">
+                                <h6>Products Infomation</h6>
+                                <table class="table table-striped table-bordered">
+                                    <tbody>
+                                        @foreach (var inf in Model.thongTinChiTietSp)
+                                        {
+                                            <tr>
+                                                <td>@inf.TenTT</td>
+                                                <td>@inf.NoiDUngTT</td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                               
+                            </div>
+                        </div>
+                        <div class="tab-pane" id="tabs-2" role="tabpanel">
+                            <div class="product__details__tab__desc">
+                                
+                                <h6>Description</h6>
+                                <div class="dropdown">
+                                    @Model.danhMucSanPham.GioiThieuSanPham
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane" id="tabs-3" role="tabpanel">
+                            <div class="product__details__tab__desc">
+                                <h6>Products Infomation</h6>
+                                <div class="text w-100">
+                                    <video class="w-100" src="@Url.Content("../LayoutIndex/video/"+Model.danhMucSanPham.WebSite+".mp4")" controls="true" loop />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+

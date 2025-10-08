@@ -1,0 +1,30 @@
+﻿@model IEnumerable<LoaiSanPham>
+<div class="section-title">
+    <h2>Sản phẩm nổi bật</h2>
+</div>
+<div class="featured__controls">
+    <ul>
+        @* <li asp-controller="Home" asp-action="SanPhamTheoLink" asp-route-maLoai="">
+            All
+         </li>  *@
+       <li>
+            @* <a asp-controller="Home" asp-action="SanPhamTheoLink"
+            asp-route-maLoai="" style="color:black; font-weight:630;">
+            All
+            </a> *@
+            <a href="https://localhost:7010/Home" style="color:black; font-weight:630;"> All</a>
+        
+            
+        </li> 
+        @foreach(var item in Model)
+        {
+            <li>
+                <a asp-controller="Home" asp-action="SanPhamTheoLink"
+                   asp-route-maLoai="@item.MaLoaiSp" style="color:black; font-weight:630;">
+                        @item.LoaiSp
+                    
+                 </a>
+            </li>
+        }
+    </ul>
+</div>

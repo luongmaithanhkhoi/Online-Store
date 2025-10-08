@@ -1,0 +1,411 @@
+﻿@{
+    ViewData["Title"] = "ShopCart Page";
+    Layout = "~/Views/Shared/_LayoutShopcart.cshtml";
+}
+@functions
+{
+    public decimal getShip(decimal input)
+    {
+        decimal getShipp;
+        if (input < 500)
+        {
+            getShipp = input * (decimal)0.05;
+            return getShipp;
+        }
+        return 0;
+    }
+    public string getStringValue(float value)
+    {
+        string a = value.ToString();
+        int length = a.Length;
+        if (length < 3)
+        {
+            return a.ToString();
+        }
+        a = a.Insert(length - 3, ".");
+        if (length > 9)
+        {
+
+            a = a.Insert(length - 9, ".");
+        }
+        if (length > 6)
+        {
+
+            a = a.Insert(length - 6, ".");
+        }
+        return a.ToString();
+    }
+
+    public string getStringValue1(decimal value)
+    {
+        string a = value.ToString();
+        int length = a.Length;
+        if (length < 0)
+        {
+            return a.ToString();
+        }
+        if (length < 3)
+        {
+            return a.ToString();
+        }
+        a = a.Insert(length - 3, ".");
+        if (length > 9)
+        {
+
+            a = a.Insert(length - 9, ".");
+        }
+        if (length > 6)
+        {
+
+            a = a.Insert(length - 6, ".");
+        }
+        return a.ToString();
+    }
+    public static string getStringName(string name)
+    {
+        name = name.Replace("-", " ");
+        name = name.ToLower();
+        string pattern = @"(\s\S)";
+        char[] charArr = name.ToCharArray();
+        charArr[0] = Char.ToUpper(charArr[0]);
+        foreach (System.Text.RegularExpressions.Match m in System.Text.RegularExpressions.Regex.Matches(name, pattern))
+        {
+            charArr[m.Index + 1] = m.Value.ToUpper().Trim()[0];
+        }
+
+        return new String(charArr);
+    }
+}
+@model Cart
+<section class="breadcrumb-section set-bg" data-setbg="../LayoutIndex/img/breadcrumb.jpg">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <div class="breadcrumb__text">
+                    <h2>Checkout</h2>
+                    <div class="breadcrumb__option">
+                        <a href="./index.html">Home</a>
+                        <span>Checkout</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Breadcrumb Section End -->
+<!-- Checkout Section Begin -->
+<section class="checkout spad">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <h6>
+                    <span class="icon_tag_alt"></span> Have a coupon? <a href="#">Click here</a> to enter your code
+                </h6>
+            </div>
+        </div>
+        <div class="checkout__form">
+            <h4>Billing Details</h4>
+           
+           @*  <form method="post" action="#" id="checkout-form"> *@
+                <div class="row">
+                    <div class="col-lg-8 col-md-6">
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <form method="post" id="name-form">
+                                    <div class="checkout__input">
+                                        <p>Fist Name<span>*</span></p>
+                                        <input type="text" id="name">
+                                    </div>
+                                </form>
+                               
+                            </div>
+                            <div class="col-lg-6">
+                                <form method="post" id="last-name-form">
+                                    <div class="checkout__input">
+                                        <p>Last Name<span>*</span></p>
+                                        <input type="text">
+                                    </div>
+                                </form>
+                                
+                            </div>
+                        </div>
+                        <div class="checkout__input">
+                        <form method="post" id="country-form">
+                                <p>Country<span>*</span></p>
+                                <input type="text">
+                            </form>
+                           
+                        </div>
+                        <div class="checkout__input">
+                            <form method="post" id="address-form">
+                            <p>Address<span>*</span></p>
+                            <input type="text" placeholder="Street Address" class="checkout__input__add">
+                            </form>
+                           
+                          @*   <input type="text" placeholder="Apartment, suite, unite ect (optinal)"> *@
+                        </div>
+                        <div class="checkout__input">
+                            <form method="post" id="city-form">
+                                <p>Town/City<span>*</span></p>
+                                <input type="text">
+                            </form>
+                            
+                        </div>
+                       @*  <div class="checkout__input">
+                            <form method="post" id="country-form">
+                            <p>Country/State<span>*</span></p>
+                            <input type="text">
+                            </form>
+                           
+                        </div> *@
+                        @* <div class="checkout__input">
+                            <form method="post" id="zip-form"> 
+                            <p>Postcode / ZIP<span>*</span></p>
+                            <input type="text">
+                            </form>
+                            
+                        </div> *@
+                        <div class="row">
+                            <div class="col-lg-6">
+                            <form id="phone-form" method="post">
+                                <div class="checkout__input">
+                                    <p>Phone<span>*</span></p>
+                                    <input type="text">
+                                </div>
+                            </form>
+                            </div>
+                            <div class="col-lg-6">
+                            <form method="post" id="email-form" novalidate>
+                               
+                                <div class="checkout__input">
+                                    <p>Email<span>*</span></p>
+                                    <input type="text">
+                                </div>
+                                </form>
+                            </div>
+                        </div>
+                    @* <form id="checkbox-form">
+                        <div class="checkout__input__checkbox">
+                           
+                            <label for="acc">
+                                Create an account?
+                                <input type="checkbox" id="acc" value="acc">
+                                <span class="checkmark"></span>
+                            </label>
+                          
+                        </div>
+                    </form> *@
+                      @*   <p>
+                            Create an account by entering the information below. If you are a returning customer
+                            please login at the top of the page
+                        </p>
+                        <div class="checkout__input">
+                            <form method="post" id="pass-form">
+                            <p>Account Password<span>*</span></p>
+                            <input type="text" >
+                            </form>
+                           
+                        </div> *@
+                        @* <div class="checkout__input__checkbox">
+                            <label for="diff-acc">
+                                Ship to a different address?
+                                <input type="checkbox" id="diff-acc">
+                                <span class="checkmark"></span>
+                            </label>
+                        </div> *@
+                        <div class="checkout__input">
+                            <form  id="note-form" >
+                            <p>Order notes<span>*</span></p>
+                            <input type="text"
+                                   placeholder="Notes about your order, e.g. special notes for delivery." required>
+                            </form>
+                            
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="checkout__order">
+                            <h4>Your Order</h4>
+                            <div class="checkout__order__products">Products <span>Total</span></div>
+                            <ul id="nav_1">
+                                <form id="namePro">
+                                @foreach (var line in Model?.Lines ?? Enumerable.Empty<CartLine>())
+                                {
+                                <li>
+                                    <span name="nameP" id="nameP">@getStringName(line.danhMucSanPham.TenSP)</span>
+                                    <span>@getStringValue(line.danhMucSanPham.GiaNhoNhat)</span>
+                                </li>
+                                }
+                                </form>
+                              @*   @foreach (var line in Model?.Lines ?? Enumerable.Empty<CartLine>())
+                                {
+                                    <li>
+                                    <span name="nameP" id="nameP">@getStringName(line.danhMucSanPham.TenSP)</span>
+                                        <span>@getStringValue(line.danhMucSanPham.GiaNhoNhat)</span>
+                                    </li>
+                                } *@
+                                @* <li>Vegetable’s Package <span>$75.99</span></li>
+                                <li>Fresh Vegetable <span>$151.99</span></li>
+                                <li>Organic Bananas <span>$53.99</span></li> *@
+                            </ul>
+                            @if (Model?.ComputeTotalValues() == null)
+                            {
+                                <div class="checkout__order__subtotal">Subtotal <span>0</span></div>
+                                <div class="checkout__order__total">Total <span>0</span></div>
+                            }
+                            else
+                            {
+                                <div class="checkout__order__subtotal">Subtotal
+                                    <span>@getStringValue1(Model.ComputeTotalValues())</span>
+                                </div>
+                                <div class="checkout__order__total">
+                                    Ship
+                                    <span> @getShip(Model.ComputeTotalValues())</span>
+                                </div>
+                                <div class="checkout__order__total">Total
+                                    <span id="total">@getStringValue1(Model.ComputeTotalValues() + getShip(Model.ComputeTotalValues()))</span>
+                                </div>
+
+                                @* <li>Subtotal <span> @getStringValue1(Model.ComputeTotalValues())</span></li>
+                                <li>Ship <span> @getShip(Model.ComputeTotalValues())</span></li>
+                                <li>Total <span> @getStringValue1(Model.ComputeTotalValues() + getShip(Model.ComputeTotalValues()))</span></li> *@
+                            }
+                           @*  <div class="checkout__order__subtotal">Subtotal <span>$750.99</span></div>
+                            <div class="checkout__order__total">Total <span>$750.99</span></div> *@
+                            @* <div class="checkout__input__checkbox">
+                                <label for="acc-or">
+                                    Create an account?
+                                    <input type="checkbox" id="acc-or">
+                                    <span class="checkmark"></span>
+                                </label>
+                            </div> *@
+                            <p>
+                                Chọn phương thức thanh toán.
+                                Mặc định sẽ thanh toán khi nhận hàng
+                            </p>
+                            @* <div class="checkout__input__checkbox">
+                                <form id="nh-form">
+                                <label >
+                                    Thanh toán khi nhận hàng
+                                    <input class="form-check-input" type="checkbox" id="nh" value="nh">
+                                    <span class="checkmark"></span>
+                                </label>
+                                </form>
+                               
+                            </div> *@
+                            <div class="checkout__input__checkbox">
+                                <form id="ck-form">
+                                <label >
+                                    Chuyển Khoản
+                                    <input class="form-check-input" type="checkbox" id="ck" value="ck">
+                                    <span class="checkmark"></span>
+                                </label>
+                                </form>
+                                
+                            </div>
+                        <button type="submit" style="background-color: red" id="btnFilter1" class="site-btn">PLACE ORDER</button>
+                        
+                        @ViewBag.error
+                        </div>
+                    </div>
+                </div>
+           @*  </form> *@
+        </div>
+        <div class="row">
+            <div class="col-lg-12">
+                <h6>
+                    <span class="icon_tag_alt"></span> Kiếm Tra Đơn Hàng? <a href="https://localhost:7010/HoaDon/DanhSachHoaDon">Bấm vào</a> để đến đơn hàng của bạn
+                </h6>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Checkout Section End -->
+<script>
+    document.getElementById('btnFilter1').addEventListener("click", function () {
+        alert("Vui Lòng Chờ");
+        var name = getSelectedInput("name-form");
+        var lastname = getSelectedInput("last-name-form");
+        var country = getSelectedInput("country-form");
+        var address = getSelectedInput("address-form");
+        var city = getSelectedInput("city-form");
+        var zip = getSelectedInput("zip-form");
+        var phone = getSelectedInput("phone-form");
+        var email = getSelectedInput("email-form");
+        var pass = getSelectedInput("pass-form");
+        var note = getSelectedInput("note-form");
+        var types = getSelectedCheckboxes("checkbox-form");
+        // var nh = getSelectedCheckboxes("nh-form");
+        var ck = getSelectedCheckboxes("ck-form");
+        var total = document.getElementById("total").innerHTML
+        var nameP = document.getElementById("nameP").innerHTML
+      
+       
+        console.log(name);
+        console.log(lastname);
+        console.log(country);
+        console.log(address);
+        console.log(city);
+        console.log(zip);
+        console.log(phone);
+        console.log(email);
+
+        console.log(pass);
+        console.log(note);
+        console.log(types);
+        console.log(ck);
+        console.log(total);
+       
+        var data = {
+            Name: name,
+            LastName: lastname,
+            Country: country,
+            Address: address,
+            City: city,
+            Zip: zip,
+            Phone: phone,
+            Email: email,
+            Pass: pass,
+            Note: note,
+            Type: types,
+            CK: ck,
+            Total: total,
+            NameP: nameP
+        }
+        fetch("/Shop/GetInfo", {
+            method: "POST",
+            headers: {
+                "Content-Type":"application/json"
+            },
+            body: JSON.stringify(data)
+        }).then(function (response) {
+            if (response.ok) {
+                return response.text();
+            } else {
+                throw new Error("Error data");
+            }
+        })
+        // .then(function(result) {
+        //     $("#print-filtered").html(result);
+            
+        // })
+        .catch(function (error) {
+            console.log("An error occured: ", error);
+        })
+    })
+    function getSelectedCheckboxes(formId) {
+        var checkboxes = $('#' + formId + ' input[type="checkbox"]:checked');
+        // var values = [];
+        // checkboxes.each(function () {
+        //     values.push($(this).attr('val'))
+         
+        // })
+        return checkboxes.val()
+    }
+    function getSelectedInput(formId) {
+        var checkboxes = $('#' + formId + ' input[type="text"]');
+        var values = [];
+       
+        return checkboxes.val()
+    }
+   
+</script>

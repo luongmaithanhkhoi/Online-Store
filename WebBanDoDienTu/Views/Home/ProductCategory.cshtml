@@ -1,0 +1,74 @@
+﻿
+@{
+    ViewData["Title"] = "ProductCategory";
+    Layout = "~/Views/Shared/_LayoutHome.cshtml";
+}
+
+@functions
+{
+    public string getStringValue(float value)
+    {
+        string a = value.ToString();
+        int length = a.Length;
+        a = a.Insert(length - 3, ".");
+        if (length > 10)
+        {
+
+            a = a.Insert(length - 9, ".");
+        }
+        if (length > 7)
+        {
+
+            a = a.Insert(length - 6, ".");
+        }
+        return a.ToString();
+    }
+
+    public static string getStringName(string name)
+    {
+        name = name.Replace("-", " ");
+        name = name.ToLower();
+        string pattern = @"(\s\S)";
+        char[] charArr = name.ToCharArray();
+        charArr[0] = Char.ToUpper(charArr[0]);
+        foreach (System.Text.RegularExpressions.Match m in System.Text.RegularExpressions.Regex.Matches(name, pattern))
+        {
+            charArr[m.Index + 1] = m.Value.ToUpper().Trim()[0];
+        }
+
+        return new String(charArr);
+    }
+
+}
+@using X.PagedList.Mvc.Core;
+
+@model X.PagedList.IPagedList<DanhMucSanPham>
+
+@foreach (var pd in Model)
+{
+    <div class="col-lg-3 col-md-4 col-sm-6 mix oranges fresh-meat ">
+        <div class="featured__item border border-dark border-3">
+            <div class="featured__item__pic set-bg" data-setbg="@Url.Content("../LayoutIndex/img/featured/" + pd.AnhDaiDien)" style="background-size: contain,  cover;">
+                <ul class="featured__item__pic__hover">
+                    <li><a href="#"><i class="fa fa-heart"></i></a></li>
+                    <li><a href="#"><i class="fa fa-retweet"></i></a></li>
+                    <li><a href="#"><i class="fa fa-shopping-cart"></i></a></li>
+                </ul>
+            </div>
+            <div class="featured__item__text ">
+                <h6><a style="font-size: 15px" href="/Home/ProductDetail?maSP=@pd.MaSP">@getStringName(pd.TenSP)</a></h6>
+                <h5>@getStringValue(pd.GiaLonNhat)</h5>
+
+            </div>
+        </div>
+    </div>
+}
+<div class="col-lg-12 d-flex justify-content-center">
+    <div class="product__pagination">
+        @Html.PagedListPager(Model, page => Url.Action("ProductCategory", new{page=page, MaHangSX=ViewBag.MaHangSX}), new
+        X.PagedList.Web.Common.PagedListRenderOptions() {
+        LiElementClasses = new List<String> {"page-item"},
+        PageClasses = new List<String> {"page-link"}
+        })
+    </div>
+</div>

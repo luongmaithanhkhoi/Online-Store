@@ -1,0 +1,60 @@
+﻿@{
+    ViewData["Title"] = "SanPhamTheoLoai";
+  
+    Layout = "~/Views/Shared/_LayoutShopcart.cshtml";
+}
+@functions
+{
+    public string getStringValue(float value)
+    {
+        string a = value.ToString();
+        int length = a.Length;
+        a = a.Insert(length - 3, ".");
+        if (length > 9)
+        {
+
+            a = a.Insert(length - 9, ".");
+        }
+        if (length > 6)
+        {
+
+            a = a.Insert(length - 6, ".");
+        }
+        return a.ToString();
+    }
+
+    public static string getStringName(string name)
+    {
+        name = name.Replace("-", " ");
+        name = name.ToLower();
+        string pattern = @"(\s\S)";
+        char[] charArr = name.ToCharArray();
+        charArr[0] = Char.ToUpper(charArr[0]);
+        foreach (System.Text.RegularExpressions.Match m in System.Text.RegularExpressions.Regex.Matches(name, pattern))
+        {
+            charArr[m.Index + 1] = m.Value.ToUpper().Trim()[0];
+        }
+
+        return new String(charArr);
+    }
+
+}
+@using X.PagedList.Mvc.Core;
+
+@model X.PagedList.IPagedList<DanhMucSanPham>
+
+@foreach (var pd in Model)
+{
+    @await Html.PartialAsync("PartialChiTietSanPhams", pd)
+
+
+}
+<div class="col-lg-12 d-flex justify-content-center">
+    <div class="product__pagination">
+        @Html.PagedListPager(Model, page => Url.Action("SanPhamTheoLoai", new{page=page, maLoai=ViewBag.maLoai}), new
+        X.PagedList.Web.Common.PagedListRenderOptions() {
+        LiElementClasses = new List<String> {"page-item"},
+        PageClasses = new List<String> {"page-link"}
+        })
+    </div>
+</div>

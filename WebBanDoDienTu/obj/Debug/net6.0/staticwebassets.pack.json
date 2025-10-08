@@ -1,0 +1,2361 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\.nuget\\packages\\bootstrap\\5.3.2\\contentFiles\\any\\any\\wwwroot\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\WebBanDoDienTu.bundle.scp.css",
+      "PackagePath": "staticwebassets\\WebBanDoDienTu.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\.DS_Store",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\.DS_Store"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\.gitignore",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\.gitignore"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\CHANGELOG.md",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\CHANGELOG.md"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\LICENSE",
+      "PackagePath": "staticwebassets\\LayoutAdmin"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\PSD\\Purple_dashboard_free.psd",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\PSD\\Purple_dashboard_free.psd"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\README.md",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\README.md"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\css\\style.css",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\css\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\css\\style.css.map",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\css\\style.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Bold.eot",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Bold.eot"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Bold.ttf",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Bold.ttf"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Bold.woff",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Bold.woff"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Bold.woff2",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Bold.woff2"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Light.eot",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Light.eot"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Light.ttf",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Light.ttf"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Light.woff",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Light.woff"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Light.woff2",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Light.woff2"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Medium.eot",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Medium.eot"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Medium.ttf",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Medium.ttf"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Medium.woff",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Medium.woff"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Medium.woff2",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Medium.woff2"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Regular.eot",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Regular.eot"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Regular.ttf",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Regular.ttf"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Regular.woff",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Regular.woff"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Regular.woff2",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\fonts\\Ubuntu\\Ubuntu-Regular.woff2"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\dashboard\\circle.png",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\dashboard\\circle.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\dashboard\\circle.svg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\dashboard\\circle.svg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\dashboard\\img_1.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\dashboard\\img_1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\dashboard\\img_2.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\dashboard\\img_2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\dashboard\\img_3.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\dashboard\\img_3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\dashboard\\img_4.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\dashboard\\img_4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces-clipart\\pic-1.png",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces-clipart\\pic-1.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces-clipart\\pic-2.png",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces-clipart\\pic-2.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces-clipart\\pic-3.png",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces-clipart\\pic-3.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces-clipart\\pic-4.png",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces-clipart\\pic-4.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face1.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face10.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face11.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face12.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face13.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face13.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face14.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face14.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face15.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face15.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face16.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face16.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face17.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face17.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face18.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face18.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face19.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face19.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face2.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face20.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face20.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face21.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face21.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face22.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face22.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face23.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face23.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face24.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face24.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face25.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face25.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face26.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face26.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face27.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face27.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face3.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face4.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face5.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face6.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face7.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face8.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\faces\\face9.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\faces\\face9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\favicon.ico",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\favicon.png",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\logo-mini.svg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\logo-mini.svg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\logo.svg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\logo.svg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\sprites\\blue.png",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\sprites\\blue.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\sprites\\dark.png",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\sprites\\dark.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\sprites\\flag.png",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\sprites\\flag.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\sprites\\green.png",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\sprites\\green.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\sprites\\jsgrid-icons.png",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\sprites\\jsgrid-icons.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\sprites\\red.png",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\sprites\\red.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\images\\sprites\\yellow.png",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\images\\sprites\\yellow.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\js\\chart.js",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\js\\chart.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\js\\dashboard.js",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\js\\dashboard.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\js\\file-upload.js",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\js\\file-upload.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\js\\hoverable-collapse.js",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\js\\hoverable-collapse.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\js\\jquery.cookie.js",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\js\\jquery.cookie.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\js\\misc.js",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\js\\misc.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\js\\off-canvas.js",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\js\\off-canvas.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\js\\todo.js",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\js\\todo.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\js\\todolist.js",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\js\\todolist.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\_dashboard.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\_dashboard.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\_demo.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\_demo.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\_fonts.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\_fonts.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\_footer.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\_footer.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\_functions.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\_functions.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\_layouts.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\_layouts.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\_misc.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\_misc.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\_navbar.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\_navbar.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\_reset.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\_reset.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\_sidebar.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\_sidebar.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\_typography.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\_typography.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\_utilities.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\_utilities.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\_variables.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\_variables.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\_vertical-wrapper.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\_vertical-wrapper.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\_widget-grid.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\_widget-grid.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\components\\_badges.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\components\\_badges.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\components\\_bootstrap-progress.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\components\\_bootstrap-progress.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\components\\_breadcrumbs.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\components\\_breadcrumbs.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\components\\_buttons.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\components\\_buttons.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\components\\_cards.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\components\\_cards.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\components\\_checkbox-radio.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\components\\_checkbox-radio.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\components\\_dropdown.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\components\\_dropdown.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\components\\_forms.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\components\\_forms.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\components\\_icons.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\components\\_icons.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\components\\_lists.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\components\\_lists.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\components\\_preview.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\components\\_preview.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\components\\_tables.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\components\\_tables.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\components\\_todo-list.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\components\\_todo-list.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\landing-screens\\_auth.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\landing-screens\\_auth.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\mixins\\_animation.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\mixins\\_animation.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\mixins\\_background.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\mixins\\_background.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\mixins\\_badges.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\mixins\\_badges.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\mixins\\_blockqoute.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\mixins\\_blockqoute.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\mixins\\_breadcrumbs.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\mixins\\_breadcrumbs.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\mixins\\_buttons.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\mixins\\_buttons.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\mixins\\_cards.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\mixins\\_cards.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\mixins\\_misc.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\mixins\\_misc.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\mixins\\_pagination.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\mixins\\_pagination.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\mixins\\_popovers.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\mixins\\_popovers.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\mixins\\_text.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\mixins\\_text.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\mixins\\_tooltips.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\mixins\\_tooltips.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\scss\\style.scss",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\scss\\style.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\vendors\\chart.js\\Chart.min.js",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\vendors\\chart.js\\Chart.min.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\vendors\\css\\vendor.bundle.base.css",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\vendors\\css\\vendor.bundle.base.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\vendors\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\vendors\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\vendors\\js\\vendor.bundle.base.js",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\vendors\\js\\vendor.bundle.base.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\vendors\\mdi\\css\\materialdesignicons.min.css",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\vendors\\mdi\\css\\materialdesignicons.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\vendors\\mdi\\css\\materialdesignicons.min.css.map",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\vendors\\mdi\\css\\materialdesignicons.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\vendors\\mdi\\fonts\\materialdesignicons-webfont.eot",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\vendors\\mdi\\fonts\\materialdesignicons-webfont.eot"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\vendors\\mdi\\fonts\\materialdesignicons-webfont.ttf",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\vendors\\mdi\\fonts\\materialdesignicons-webfont.ttf"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\vendors\\mdi\\fonts\\materialdesignicons-webfont.woff",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\vendors\\mdi\\fonts\\materialdesignicons-webfont.woff"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\assets\\vendors\\mdi\\fonts\\materialdesignicons-webfont.woff2",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\assets\\vendors\\mdi\\fonts\\materialdesignicons-webfont.woff2"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\gulp-tasks\\inject.js",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\gulp-tasks\\inject.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\gulp-tasks\\serve.js",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\gulp-tasks\\serve.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\gulp-tasks\\vendors.js",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\gulp-tasks\\vendors.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\gulpfile.js",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\gulpfile.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\index.html",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\package.json",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\package.json"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\pages\\charts\\chartjs.html",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\pages\\charts\\chartjs.html"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\pages\\forms\\basic_elements.html",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\pages\\forms\\basic_elements.html"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\pages\\icons\\mdi.html",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\pages\\icons\\mdi.html"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\pages\\samples\\blank-page.html",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\pages\\samples\\blank-page.html"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\pages\\samples\\error-404.html",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\pages\\samples\\error-404.html"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\pages\\samples\\error-500.html",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\pages\\samples\\error-500.html"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\pages\\samples\\login.html",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\pages\\samples\\login.html"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\pages\\samples\\register.html",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\pages\\samples\\register.html"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\pages\\tables\\basic-table.html",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\pages\\tables\\basic-table.html"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\pages\\ui-features\\buttons.html",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\pages\\ui-features\\buttons.html"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\pages\\ui-features\\typography.html",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\pages\\ui-features\\typography.html"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\partials\\_footer.html",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\partials\\_footer.html"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\partials\\_navbar.html",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\partials\\_navbar.html"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\partials\\_sidebar.html",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\partials\\_sidebar.html"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutAdmin\\screenshot.jpg",
+      "PackagePath": "staticwebassets\\LayoutAdmin\\screenshot.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\LayoutIndex\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\css\\elegant-icons.css",
+      "PackagePath": "staticwebassets\\LayoutIndex\\css\\elegant-icons.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\css\\font-awesome.min.css",
+      "PackagePath": "staticwebassets\\LayoutIndex\\css\\font-awesome.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\css\\jquery-ui.min.css",
+      "PackagePath": "staticwebassets\\LayoutIndex\\css\\jquery-ui.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\css\\nice-select.css",
+      "PackagePath": "staticwebassets\\LayoutIndex\\css\\nice-select.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\css\\owl.carousel.min.css",
+      "PackagePath": "staticwebassets\\LayoutIndex\\css\\owl.carousel.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\css\\slicknav.min.css",
+      "PackagePath": "staticwebassets\\LayoutIndex\\css\\slicknav.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\css\\style.css",
+      "PackagePath": "staticwebassets\\LayoutIndex\\css\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\fonts\\ElegantIcons.eot",
+      "PackagePath": "staticwebassets\\LayoutIndex\\fonts\\ElegantIcons.eot"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\fonts\\ElegantIcons.svg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\fonts\\ElegantIcons.svg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\fonts\\ElegantIcons.ttf",
+      "PackagePath": "staticwebassets\\LayoutIndex\\fonts\\ElegantIcons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\fonts\\ElegantIcons.woff",
+      "PackagePath": "staticwebassets\\LayoutIndex\\fonts\\ElegantIcons.woff"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\fonts\\FontAwesome.otf",
+      "PackagePath": "staticwebassets\\LayoutIndex\\fonts\\FontAwesome.otf"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\fonts\\fontawesome-webfont.eot",
+      "PackagePath": "staticwebassets\\LayoutIndex\\fonts\\fontawesome-webfont.eot"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\fonts\\fontawesome-webfont.svg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\fonts\\fontawesome-webfont.svg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\fonts\\fontawesome-webfont.ttf",
+      "PackagePath": "staticwebassets\\LayoutIndex\\fonts\\fontawesome-webfont.ttf"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\fonts\\fontawesome-webfont.woff",
+      "PackagePath": "staticwebassets\\LayoutIndex\\fonts\\fontawesome-webfont.woff"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\fonts\\fontawesome-webfont.woff2",
+      "PackagePath": "staticwebassets\\LayoutIndex\\fonts\\fontawesome-webfont.woff2"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\acer-aspire-7-gaming-a715-43g-r8ga-r5-nhqhdsv002-ab-note.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\acer-aspire-7-gaming-a715-43g-r8ga-r5-nhqhdsv002-ab-note.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\acer-aspire-7-gaming-a715-43g-r8ga-r5-nhqhdsv002-xy-1.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\acer-aspire-7-gaming-a715-43g-r8ga-r5-nhqhdsv002-xy-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\apple-macbook-air-m2-2023-16gb-silver-1.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\apple-macbook-air-m2-2023-16gb-silver-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\apple-macbook-air-m2-2023-16gb-silver-2.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\apple-macbook-air-m2-2023-16gb-silver-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\apple-macbook-air-m2-2023-16gb-silver-3.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\apple-macbook-air-m2-2023-16gb-silver-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\apple-macbook-air-m2-2023-16gb-silver-4.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\apple-macbook-air-m2-2023-16gb-silver-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\apple-macbook-air-m2-2023-16gb-silver-5.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\apple-macbook-air-m2-2023-16gb-silver-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\apple-macbook-air-m2-2023-16gb-silver-6.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\apple-macbook-air-m2-2023-16gb-silver-6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\apple-macbook-air-m2-2023-16gb-silver-7.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\apple-macbook-air-m2-2023-16gb-silver-7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-43g-r8ga-r5-nhqhdsv002-1.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-43g-r8ga-r5-nhqhdsv002-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-43g-r8ga-r5-nhqhdsv002-2.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-43g-r8ga-r5-nhqhdsv002-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-43g-r8ga-r5-nhqhdsv002-3.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-43g-r8ga-r5-nhqhdsv002-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-43g-r8ga-r5-nhqhdsv002-4.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-43g-r8ga-r5-nhqhdsv002-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-43g-r8ga-r5-nhqhdsv002-5.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-43g-r8ga-r5-nhqhdsv002-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-43g-r8ga-r5-nhqhdsv002-6.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-43g-r8ga-r5-nhqhdsv002-6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-76g-59mw-i5-nhqmysv001-slider-1.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-76g-59mw-i5-nhqmysv001-slider-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-76g-59mw-i5-nhqmysv001-slider-2.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-76g-59mw-i5-nhqmysv001-slider-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-76g-59mw-i5-nhqmysv001-slider-3.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-76g-59mw-i5-nhqmysv001-slider-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-76g-59mw-i5-nhqmysv001-slider-4.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-76g-59mw-i5-nhqmysv001-slider-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-76g-59mw-i5-nhqmysv001-slider-5.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-76g-59mw-i5-nhqmysv001-slider-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-76g-59mw-i5-nhqmysv001-slider-6.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-76g-59mw-i5-nhqmysv001-slider-6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-76g-59mw-i5-nhqmysv001-slider-7.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-acer-aspire-7-gaming-a715-76g-59mw-i5-nhqmysv001-slider-7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-1.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-2.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-3.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-4.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-5.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-6.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-7.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-8.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-ab-2.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-ab-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-ab-3.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-ab-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-ab-4.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-ab-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-ab-8.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-ab-8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-thumbvideo.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2022-16gb-thumbvideo.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2023-slider-1.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2023-slider-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2023-slider-2.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\All-img\\vi-vn-apple-macbook-air-m2-2023-slider-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\OG.png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\OG.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\banner\\banner-1.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\banner\\banner-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\banner\\banner-2.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\banner\\banner-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\blog\\blog-1.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\blog\\blog-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\blog\\blog-2.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\blog\\blog-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\blog\\blog-3.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\blog\\blog-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\blog\\blog-4.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\blog\\blog-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\blog\\blog-5.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\blog\\blog-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\blog\\blog-6.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\blog\\blog-6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\blog\\details\\details-author.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\blog\\details\\details-author.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\blog\\details\\details-hero.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\blog\\details\\details-hero.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\blog\\details\\details-pic.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\blog\\details\\details-pic.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\blog\\sidebar\\sr-1.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\blog\\sidebar\\sr-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\blog\\sidebar\\sr-2.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\blog\\sidebar\\sr-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\blog\\sidebar\\sr-3.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\blog\\sidebar\\sr-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\breadcrumb.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\breadcrumb.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\cart\\cart-1.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\cart\\cart-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\cart\\cart-2.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\cart\\cart-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\cart\\cart-3.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\cart\\cart-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\categories\\Dell.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\categories\\Dell.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\categories\\Lenovo.png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\categories\\Lenovo.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\categories\\apple.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\categories\\apple.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\categories\\b.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\categories\\b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\categories\\cat-1.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\categories\\cat-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\categories\\cat-2.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\categories\\cat-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\categories\\cat-3.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\categories\\cat-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\categories\\cat-4.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\categories\\cat-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\categories\\cat-5.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\categories\\cat-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\categories\\msiLogo.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\categories\\msiLogo.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\categories\\samsungLogo.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\categories\\samsungLogo.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\Galaxy-S22-Ultra-Burgundy-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\Galaxy-S22-Ultra-Burgundy-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\Samsung-Galaxy-S21-FE-vang-1-2-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\Samsung-Galaxy-S21-FE-vang-1-2-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\Xiaomi-12-xam-thumb-mau-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\Xiaomi-12-xam-thumb-mau-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\a.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\a.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\acer-aspire-7-gaming-a715-43g-r8ga-r5.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\acer-aspire-7-gaming-a715-43g-r8ga-r5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\acer-aspire-7-gaming-a715-76g-59mw-i5-nhqmysv001-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\acer-aspire-7-gaming-a715-76g-59mw-i5-nhqmysv001-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\acer-aspire-7-gaming-a715-76g-59mw-i5.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\acer-aspire-7-gaming-a715-76g-59mw-i5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\acer-nitro-5-an515-58-769j-i7-nhqfhsv003-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\acer-nitro-5-an515-58-769j-i7-nhqfhsv003-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\acer-nitro-5-gaming-an515-57-5669-i5-11400h-8gb-512gb-144hz-4gb-gtx1650-win11-nhqehsv001-031221-100506-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\acer-nitro-5-gaming-an515-57-5669-i5-11400h-8gb-512gb-144hz-4gb-gtx1650-win11-nhqehsv001-031221-100506-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\apple-macbook-air-15-inch-m2-2023-midnight-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\apple-macbook-air-15-inch-m2-2023-midnight-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\apple-macbook-air-15-inch-m2-2023.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\apple-macbook-air-15-inch-m2-2023.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\apple-macbook-air-m2-2022-16gb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\apple-macbook-air-m2-2022-16gb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\apple-macbook-air-m2-2022-16gb.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\apple-macbook-air-m2-2022-16gb.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\apple-macbook-air-m2-2022-bac-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\apple-macbook-air-m2-2022-bac-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\apple-macbook-air-m2-2023-starlight-thumb-600x600 (1).jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\apple-macbook-air-m2-2023-starlight-thumb-600x600 (1).jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\apple-macbook-air-m2-2023-starlight-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\apple-macbook-air-m2-2023-starlight-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\apple-macbook-pro-13-inch-m2-2022-xam-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\apple-macbook-pro-13-inch-m2-2022-xam-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\apple-macbook-pro-m2-2022-16gb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\apple-macbook-pro-m2-2022-16gb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\apple-macbook-pro-m2-2022-xam-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\apple-macbook-pro-m2-2022-xam-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\apple.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\apple.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\asus-tuf-gaming-f15-fx506hc-i5-hn949w-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\asus-tuf-gaming-f15-fx506hc-i5-hn949w-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\asus-tuf-gaming-f15-fx507zc4-i5-hn074w-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\asus-tuf-gaming-f15-fx507zc4-i5-hn074w-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\asus-tuf-gaming-f17-fx706hf-i5-hx390w-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\asus-tuf-gaming-f17-fx706hf-i5-hx390w-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\asus-vivobook-15-x1504va-i5-nj025w-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\asus-vivobook-15-x1504va-i5-nj025w-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\asus-vivobook-go-15-e1504fa-r5-nj776w-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\asus-vivobook-go-15-e1504fa-r5-nj776w-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\asus-vivobook-x415ea-i3-ek2034w-thumb-laptop-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\asus-vivobook-x415ea-i3-ek2034w-thumb-laptop-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\b.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\b8a10-95ac-4e6d-9e50-2808c2959505__1__15430e9a7a954cd9a4427309477cb0df_e869da53af56496c9c74617366a28e2b_medium.webp",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\b8a10-95ac-4e6d-9e50-2808c2959505__1__15430e9a7a954cd9a4427309477cb0df_e869da53af56496c9c74617366a28e2b_medium.webp"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\bao-hanh-lenovo-2-nam-1.png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\bao-hanh-lenovo-2-nam-1.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\dell-inspiron-15-3520-i3-i3u082w11blu-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\dell-inspiron-15-3520-i3-i3u082w11blu-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\dell-inspiron-15-3520-i3.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\dell-inspiron-15-3520-i3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\dell-vostro-15-3520-i3-5m2tt1-090823-041032-600x600.png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\dell-vostro-15-3520-i3-5m2tt1-090823-041032-600x600.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\dell-vostro-3520-i3-v5i3614w1-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\dell-vostro-3520-i3-v5i3614w1-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\feature-1.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\feature-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\feature-2.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\feature-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\feature-3.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\feature-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\feature-4.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\feature-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\feature-5.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\feature-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\feature-6.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\feature-6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\feature-7.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\feature-7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\feature-8.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\feature-8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\hp-15s-fq5162tu-i5-7c134pa-thumb-600x600 (1).jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\hp-15s-fq5162tu-i5-7c134pa-thumb-600x600 (1).jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\hp-15s-fq5162tu-i5-7c134pa-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\hp-15s-fq5162tu-i5-7c134pa-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\hp-15s-fq5229tu-i3-8u237pa-thumb-600x600 (1).png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\hp-15s-fq5229tu-i3-8u237pa-thumb-600x600 (1).png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\hp-15s-fq5229tu-i3-8u237pa-thumb-600x600.png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\hp-15s-fq5229tu-i3-8u237pa-thumb-600x600.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\iPhone-14-plus-thumb-xanh-1-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\iPhone-14-plus-thumb-xanh-1-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\iPhone-14-thumb-tim-1-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\iPhone-14-thumb-tim-1-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\iphone-11-trang-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\iphone-11-trang-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\iphone-11-trang.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\iphone-11-trang.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\iphone-12-tim-1-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\iphone-12-tim-1-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\iphone-12-tim.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\iphone-12-tim.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\iphone-13-pink-2-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\iphone-13-pink-2-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\iphone-14-pro-max-tim-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\iphone-14-pro-max-tim-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\iphone-14-pro-tim-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\iphone-14-pro-tim-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\iphone-15-den-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\iphone-15-den-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\iphone-15-plus-128gb-xanh-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\iphone-15-plus-128gb-xanh-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\iphone-15-pro-blue-thumbnew-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\iphone-15-pro-blue-thumbnew-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\iphone-15-pro-max-blue-thumbnew-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\iphone-15-pro-max-blue-thumbnew-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\lenovo-ideapad-3-15iau7-i3-82rk005lvn-281122-051953-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\lenovo-ideapad-3-15iau7-i3-82rk005lvn-281122-051953-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\lenovo-ideapad-3-15itl6-i3-82h803sfvn-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\lenovo-ideapad-3-15itl6-i3-82h803sfvn-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\lenovo-legion-5-15iah7-i5-82rc003wvn-a-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\lenovo-legion-5-15iah7-i5-82rc003wvn-a-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\logo-acer-149x40.png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\logo-acer-149x40.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\logo-asus-149x40.png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\logo-asus-149x40.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\logo-dell-149x40.png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\logo-dell-149x40.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\logo-hp-149x40-1.png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\logo-hp-149x40-1.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\logo-lenovo-149x40.png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\logo-lenovo-149x40.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\logo-lg-149x40.png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\logo-lg-149x40.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\logo-macbook-149x40.png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\logo-macbook-149x40.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\logo-msi-149x40.png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\logo-msi-149x40.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\macbook-air-m1-2020-gray-600x600 (1).jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\macbook-air-m1-2020-gray-600x600 (1).jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\macbook-air-m1-2020-gray-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\macbook-air-m1-2020-gray-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\macbook-pro-16-inch-m2-pro-gray-thumb-1-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\macbook-pro-16-inch-m2-pro-gray-thumb-1-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\msi-logo_w.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\msi-logo_w.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\msiLogo.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\msiLogo.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\msiLogo.png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\msiLogo.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\o.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\o.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\oppo-a17-den-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\oppo-a17-den-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\oppo-a18-xanh-thumb-1-2-3-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\oppo-a18-xanh-thumb-1-2-3-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\oppo-a38-gold-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\oppo-a38-gold-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\oppo-a57-xanh-thumb-1-600x600.jpeg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\oppo-a57-xanh-thumb-1-600x600.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\oppo-a58-4g-green-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\oppo-a58-4g-green-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\oppo-a77s-den-thumb-1-2-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\oppo-a77s-den-thumb-1-2-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\oppo-a78-xanh-thumb-1-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\oppo-a78-xanh-thumb-1-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\oppo-a98-5g-xanh-thumb-1-2-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\oppo-a98-5g-xanh-thumb-1-2-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\oppo-find-n2-flip-purple-thumb-1-600x600-1-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\oppo-find-n2-flip-purple-thumb-1-600x600-1-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\oppo-find-n3-vang-dong-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\oppo-find-n3-vang-dong-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\oppo-n3-flip-den-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\oppo-n3-flip-den-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\oppo-reno10-blue-thumbnew-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\oppo-reno10-blue-thumbnew-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\oppo-reno10-pro-grey-thumbnew-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\oppo-reno10-pro-grey-thumbnew-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\oppo-reno10-pro-plus-thumbnew-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\oppo-reno10-pro-plus-thumbnew-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\oppo-reno7-5g-xanh-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\oppo-reno7-5g-xanh-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\oppo-reno8-pro-thumb-den-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\oppo-reno8-pro-thumb-den-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\oppo-reno8t-4g-den1-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\oppo-reno8t-4g-den1-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\oppo-reno8t-den1-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\oppo-reno8t-den1-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\realme-10-thumb-1-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\realme-10-thumb-1-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\realme-11-pro-5g-green-thumb-1-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\realme-11-pro-5g-green-thumb-1-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\realme-11-pro-plus-5g-thumb-600x600.jpeg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\realme-11-pro-plus-5g-thumb-600x600.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\realme-11-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\realme-11-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\realme-c30s-3gb-64gb-blue-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\realme-c30s-3gb-64gb-blue-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\realme-c35-vang-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\realme-c35-vang-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\realme-c51-xanh-thumbnail-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\realme-c51-xanh-thumbnail-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\realme-c53-gold-thumb-1-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\realme-c53-gold-thumb-1-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-a04-thumb-xanh-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-a04-thumb-xanh-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-a04s-thumb-den-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-a04s-thumb-den-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-a05-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-a05-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-a05s-sliver-thumb-600x600.jpeg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-a05s-sliver-thumb-600x600.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-a14-5g-thumb-nau-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-a14-5g-thumb-nau-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-a14-tlte-thumb-den-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-a14-tlte-thumb-den-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-a24-black-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-a24-black-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-a34-thumb-den-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-a34-thumb-den-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-a54-thumb-tim-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-a54-thumb-tim-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-m34-xanh-ngoc-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-m34-xanh-ngoc-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-m54-bac-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-m54-bac-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-s23-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-s23-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-s23-fe-xanh-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-s23-fe-xanh-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-s23-plus-3-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-s23-plus-3-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-s23-ultra-thumb-xanh-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-s23-ultra-thumb-xanh-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-z-flip4-5g-128gb-thumb-tim-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-z-flip4-5g-128gb-thumb-tim-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-z-fold4-kem-256gb-600x600 (1).jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-z-fold4-kem-256gb-600x600 (1).jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-z-fold4-kem-256gb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-z-fold4-kem-256gb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsung-galaxy-z-fold5- kem-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsung-galaxy-z-fold5- kem-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\samsungLogo.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\samsungLogo.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\vivo-v25-5g-vang-thumb-1-1-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\vivo-v25-5g-vang-thumb-1-1-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\vivo-v25-pro-5g-xanh-thumb-1-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\vivo-v25-pro-5g-xanh-thumb-1-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\vivo-v27e-tim-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\vivo-v27e-tim-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\vivo-v29-tim-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\vivo-v29-tim-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\vivo-v29e-tim-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\vivo-v29e-tim-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\vivo-y02s-thumb-xanh-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\vivo-y02s-thumb-xanh-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\vivo-y02t-xanh-tim-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\vivo-y02t-xanh-tim-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\vivo-y16-vang-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\vivo-y16-vang-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\vivo-y17-tim-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\vivo-y17-tim-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\vivo-y22s-vang-thumb-1-2-600x600.jpeg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\vivo-y22s-vang-thumb-1-2-600x600.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\vivo-y35-thumb-1-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\vivo-y35-thumb-1-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\vivo-y36-xanh-thumbnew-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\vivo-y36-xanh-thumbnew-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\xiaomi-13-lite-den-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\xiaomi-13-lite-den-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\xiaomi-13-t-xanh-duong-thumb-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\xiaomi-13-t-xanh-duong-thumb-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\xiaomi-13t-pro-xanh-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\xiaomi-13t-pro-xanh-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\xiaomi-redmi-12-bac-thumb-(1)-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\xiaomi-redmi-12-bac-thumb-(1)-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\xiaomi-redmi-12-pro-4g-xanh-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\xiaomi-redmi-12-pro-4g-xanh-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\xiaomi-redmi-12c-grey-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\xiaomi-redmi-12c-grey-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\xiaomi-redmi-13c-xanh-1-2-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\xiaomi-redmi-13c-xanh-1-2-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\xiaomi-redmi-a2-xanh-duong-thumbnail-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\xiaomi-redmi-a2-xanh-duong-thumbnail-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\xiaomi-redmi-note-12-pro-5g-momo-1-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\xiaomi-redmi-note-12-pro-5g-momo-1-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\xiaomi-redmi-note-12-pro-5g-tim-thumb-1-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\xiaomi-redmi-note-12-pro-5g-tim-thumb-1-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\xiaomi-redmi-note-12-vang-1-thumb-momo-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\xiaomi-redmi-note-12-vang-1-thumb-momo-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\xiaomi-redmi-note12s-den-thumb-600x600.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\xiaomi-redmi-note12s-den-thumb-600x600.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\z.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\z.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\featured\\z.png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\featured\\z.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\hero\\banner.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\hero\\banner.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\language.png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\language.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\latest-product\\lp-1.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\latest-product\\lp-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\latest-product\\lp-2.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\latest-product\\lp-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\latest-product\\lp-3.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\latest-product\\lp-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\logo.png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\payment-item.png",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\payment-item.png"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\details\\product-details-1.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\details\\product-details-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\details\\product-details-2.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\details\\product-details-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\details\\product-details-3.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\details\\product-details-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\details\\product-details-4.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\details\\product-details-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\details\\product-details-5.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\details\\product-details-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\details\\thumb-1.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\details\\thumb-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\details\\thumb-2.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\details\\thumb-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\details\\thumb-3.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\details\\thumb-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\details\\thumb-4.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\details\\thumb-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\discount\\pd-1.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\discount\\pd-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\discount\\pd-2.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\discount\\pd-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\discount\\pd-3.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\discount\\pd-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\discount\\pd-4.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\discount\\pd-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\discount\\pd-5.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\discount\\pd-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\discount\\pd-6.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\discount\\pd-6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\product-1.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\product-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\product-10.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\product-10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\product-11.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\product-11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\product-12.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\product-12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\product-2.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\product-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\product-3.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\product-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\product-4.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\product-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\product-5.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\product-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\product-6.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\product-6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\product-7.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\product-7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\product-8.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\product-8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\img\\product\\product-9.jpg",
+      "PackagePath": "staticwebassets\\LayoutIndex\\img\\product\\product-9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\index.html",
+      "PackagePath": "staticwebassets\\LayoutIndex\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\LayoutIndex\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\js\\jquery-3.3.1.min.js",
+      "PackagePath": "staticwebassets\\LayoutIndex\\js\\jquery-3.3.1.min.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\js\\jquery-ui.min.js",
+      "PackagePath": "staticwebassets\\LayoutIndex\\js\\jquery-ui.min.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\js\\jquery.nice-select.min.js",
+      "PackagePath": "staticwebassets\\LayoutIndex\\js\\jquery.nice-select.min.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\js\\jquery.slicknav.js",
+      "PackagePath": "staticwebassets\\LayoutIndex\\js\\jquery.slicknav.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\js\\main.js",
+      "PackagePath": "staticwebassets\\LayoutIndex\\js\\main.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\js\\main2.js",
+      "PackagePath": "staticwebassets\\LayoutIndex\\js\\main2.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\js\\mixitup.min.js",
+      "PackagePath": "staticwebassets\\LayoutIndex\\js\\mixitup.min.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\js\\owl.carousel.min.js",
+      "PackagePath": "staticwebassets\\LayoutIndex\\js\\owl.carousel.min.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\js\\script.js",
+      "PackagePath": "staticwebassets\\LayoutIndex\\js\\script.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\_dashboard.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\_dashboard.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\_demo.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\_demo.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\_fonts.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\_fonts.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\_footer.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\_footer.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\_functions.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\_functions.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\_layouts.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\_layouts.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\_misc.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\_misc.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\_navbar.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\_navbar.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\_reset.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\_reset.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\_sidebar.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\_sidebar.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\_typography.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\_typography.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\_utilities.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\_utilities.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\_variables.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\_variables.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\_vertical-wrapper.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\_vertical-wrapper.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\_widget-grid.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\_widget-grid.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\components\\_badges.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\components\\_badges.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\components\\_bootstrap-progress.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\components\\_bootstrap-progress.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\components\\_breadcrumbs.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\components\\_breadcrumbs.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\components\\_buttons.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\components\\_buttons.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\components\\_cards.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\components\\_cards.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\components\\_checkbox-radio.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\components\\_checkbox-radio.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\components\\_dropdown.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\components\\_dropdown.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\components\\_forms.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\components\\_forms.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\components\\_icons.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\components\\_icons.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\components\\_lists.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\components\\_lists.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\components\\_preview.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\components\\_preview.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\components\\_tables.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\components\\_tables.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\components\\_todo-list.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\components\\_todo-list.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\landing-screens\\_auth.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\landing-screens\\_auth.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\mixins\\_animation.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\mixins\\_animation.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\mixins\\_background.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\mixins\\_background.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\mixins\\_badges.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\mixins\\_badges.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\mixins\\_blockqoute.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\mixins\\_blockqoute.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\mixins\\_breadcrumbs.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\mixins\\_breadcrumbs.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\mixins\\_buttons.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\mixins\\_buttons.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\mixins\\_cards.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\mixins\\_cards.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\mixins\\_misc.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\mixins\\_misc.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\mixins\\_pagination.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\mixins\\_pagination.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\mixins\\_popovers.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\mixins\\_popovers.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\mixins\\_text.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\mixins\\_text.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\mixins\\_tooltips.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\mixins\\_tooltips.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\scss\\style.scss",
+      "PackagePath": "staticwebassets\\LayoutIndex\\scss\\style.scss"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\video\\Acer-Aspire-7-Gaming.mp4",
+      "PackagePath": "staticwebassets\\LayoutIndex\\video\\Acer-Aspire-7-Gaming.mp4"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\video\\Acer_Aspire 7_ RTX_2050.mp4",
+      "PackagePath": "staticwebassets\\LayoutIndex\\video\\Acer_Aspire 7_ RTX_2050.mp4"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\video\\MacBook-Air-15”-Apple.mp4",
+      "PackagePath": "staticwebassets\\LayoutIndex\\video\\MacBook-Air-15”-Apple.mp4"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\LayoutIndex\\video\\Macbook-Air-M2.mp4",
+      "PackagePath": "staticwebassets\\LayoutIndex\\video\\Macbook-Air-M2.mp4"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\css\\ConfigHomeCss.css",
+      "PackagePath": "staticwebassets\\css\\ConfigHomeCss.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\css\\StyleSheet.css",
+      "PackagePath": "staticwebassets\\css\\StyleSheet.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\thanh\\Exercise\\Công nghê Net\\WebBanDoDienTu\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.WebBanDoDienTu.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.build.WebBanDoDienTu.props",
+      "PackagePath": "build\\WebBanDoDienTu.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildMultiTargeting.WebBanDoDienTu.props",
+      "PackagePath": "buildMultiTargeting\\WebBanDoDienTu.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildTransitive.WebBanDoDienTu.props",
+      "PackagePath": "buildTransitive\\WebBanDoDienTu.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

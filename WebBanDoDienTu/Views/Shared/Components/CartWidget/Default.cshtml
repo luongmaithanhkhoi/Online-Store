@@ -1,0 +1,13 @@
+﻿@model Cart
+<a href="/ShopCart"> 
+    <i class="fa fa-shopping-bag">   </i>
+    @if (Model?.Lines.Count == null)
+    {
+        <span>0</span>
+    } else
+    {
+        <span>@Model?.Lines.Count</span>
+    }
+    
+
+</a>

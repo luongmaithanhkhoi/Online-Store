@@ -1,0 +1,82 @@
+﻿@model IEnumerable<LoaiSanPham>
+
+
+<div class="col-lg-3">
+    <div class="hero__categories">
+        <div class="hero__categories__all" style="background-color: red">
+            <i class="fa fa-bars"></i>
+            <span>Danh Mục Sản Phẩm</span>
+        </div>
+        <ul>
+            @foreach(var item in Model)
+            {
+                var getUrl = "https://localhost:7010/api/productapi/" + item.MaLoaiSp;
+            
+                @* <li>
+                    <a style="cursor:pointer" onclick="showProductByCategory('@getUrl')">@item.LoaiSp</a>
+                </li> *@
+                   <li><a asp-controller="Home" asp-action="SanPhamTheoLoai" asp-route-maLoai="@item.MaLoaiSp">@item.LoaiSp</a> </li>
+            }
+
+        </ul>
+    </div>
+</div>
+
+@* <script>
+    let sps = []
+    let perPage = 4;
+    let currentPage = 1;
+    let start = 0;
+    let end = perPage;
+    const totalPage = product;
+    const btnNext = document.querySelector('.btn-next');
+    function showProductByCategory(getUrl) {
+        var str = '';
+        $.ajax({
+            type: 'GET',
+            url: getUrl,
+            dataType: 'json',
+            success: function(data) {
+                $.each(data, function(key, val) {
+                    str += '<div class=" col-lg-3 col-md-4 col-sm-6 mix oranges fresh-meat">';
+                    str += '<div class="featured__item border border-dark border-3">';
+                    str += '<div class="featured__item__pic set-bg" data-setbg=\"';
+                    var linkImage = "../LayoutIndex/img/featured/" + $.trim(val.anhDaiDien);
+                    str += linkImage;
+                    str += '\" style="background-size: contain,  cover; background-image: url(&quot;';
+                    str += linkImage;
+                    str += '&quot;)">';
+                    str += '<ul class="featured__item__pic__hover">';
+                    str += '<li><a href="#"><i class="fa fa-heart"></i></a></li>';
+                    str += '<li><a href="#"><i class="fa fa-retweet"></i></a></li>';
+                    str += '<li><a href="#"><i class="fa fa-shopping-cart"></i></a></li>';
+                    str += '</ul></div>';
+                    str += '<div class="featured__item__text">';
+                    // str += '<h6><a asp-controller="Home" asp-action="SanPhamTheoLoai" asp-route-maLoai=\"';
+                    // var item = val.maLoaiSp;
+                    // str += item;
+                    // str =+ '\" href=\"/Home/ProductDetail?maSP=';
+                    str += '<h6><a href=\"/Home/ProductDetail?maSP=';
+                    str += $.trim(val.maSP);
+                    str += '\">';
+                    str += $.trim(val.tenSP);
+                    str += '</a> </h6> <h5>';
+                    str += val.giaLonNhat.toString();
+                    str += '</h5></div></div></div>';
+                    // str += '</div>< ul class="listPage" > </ul> < /div>';
+               
+                    // str += '<p>' + val.tenSP + '</p>';
+                });
+                $('#displayProducts').html(str);
+            },
+            Error: function (xhr) {
+                alert(xhr.responeText)
+            }
+
+        });
+    }
+
+
+</script>
+
+ *@
